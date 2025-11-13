@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.lautech.edu.ng/">
+  <channel>
+    <title>Postgraduate</title>
+    <link>https://www.lautech.edu.ng/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>62nd Inaugural Lecture</title>
+  <link>https://www.lautech.edu.ng/62nd-inaugural-lecture</link>
+  <description><![CDATA[
+<span>62nd Inaugural Lecture</span>
+
+<span><span>Webmaster</span></span>
+
+<span>Thu, 04/03/2025 - 19:17
+</span>
+]]></description>
+  <pubDate>Thu, 03 Apr 2025 17:17:38 +0000</pubDate>
+    <dc:creator>Webmaster</dc:creator>
+    <guid isPermaLink="false">148 at https://www.lautech.edu.ng</guid>
+    <comments>https://www.lautech.edu.ng/62nd-inaugural-lecture#comments</comments>
+    </item>
+<item>
+  <title>63rd Inaugural Lecture</title>
+  <link>https://www.lautech.edu.ng/63rd-inaugural-lecture</link>
+  <description><![CDATA[
+<span>63rd Inaugural Lecture</span>
+
+<span><span>Webmaster</span></span>
+
+<span>Thu, 04/03/2025 - 13:26
+</span>
+]]></description>
+  <pubDate>Thu, 03 Apr 2025 11:26:39 +0000</pubDate>
+    <dc:creator>Webmaster</dc:creator>
+    <guid isPermaLink="false">147 at https://www.lautech.edu.ng</guid>
+    <comments>https://www.lautech.edu.ng/63rd-inaugural-lecture#comments</comments>
+    </item>
+<item>
+  <title>LAUTECH Annual Reports (2021/2022; 2022/2023 and 2023/2024)</title>
+  <link>https://www.lautech.edu.ng/lautech-annual-reports-20212022-20222023-and-20232024</link>
+  <description><![CDATA[
+<span>LAUTECH Annual Reports (2021/2022; 2022/2023 and 2023/2024)</span>
+
+<span><span>admin</span></span>
+
+<span>Mon, 03/10/2025 - 23:18
+</span>
+]]></description>
+  <pubDate>Mon, 10 Mar 2025 22:18:57 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">138 at https://www.lautech.edu.ng</guid>
+    <comments>https://www.lautech.edu.ng/lautech-annual-reports-20212022-20222023-and-20232024#comments</comments>
+    </item>
+
+  </channel>
+</rss>

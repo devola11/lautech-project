@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.lautech.edu.ng/index.php/">
+  <channel>
+    <title>Postgraduate</title>
+    <link>https://www.lautech.edu.ng/index.php/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>62nd Inaugural Lecture</title>
+  <link>https://www.lautech.edu.ng/index.php/62nd-inaugural-lecture</link>
+  <description><![CDATA[
+<span>62nd Inaugural Lecture</span>
+
+<span><span>Webmaster</span></span>
+
+<span>Thu, 04/03/2025 - 19:17
+</span>
+]]></description>
+  <pubDate>Thu, 03 Apr 2025 17:17:38 +0000</pubDate>
+    <dc:creator>Webmaster</dc:creator>
+    <guid isPermaLink="false">148 at https://www.lautech.edu.ng</guid>
+    </item>
+<item>
+  <title>63rd Inaugural Lecture</title>
+  <link>https://www.lautech.edu.ng/index.php/63rd-inaugural-lecture</link>
+  <description><![CDATA[
+<span>63rd Inaugural Lecture</span>
+
+<span><span>Webmaster</span></span>
+
+<span>Thu, 04/03/2025 - 13:26
+</span>
+]]></description>
+  <pubDate>Thu, 03 Apr 2025 11:26:39 +0000</pubDate>
+    <dc:creator>Webmaster</dc:creator>
+    <guid isPermaLink="false">147 at https://www.lautech.edu.ng</guid>
+    </item>
+
+  </channel>
+</rss>

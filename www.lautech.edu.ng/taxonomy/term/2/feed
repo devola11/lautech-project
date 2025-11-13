@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.lautech.edu.ng/">
+  <channel>
+    <title>Undergraduate</title>
+    <link>https://www.lautech.edu.ng/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>62nd Inaugural Lecture Reception</title>
+  <link>https://www.lautech.edu.ng/62nd-inaugural-lecture-reception</link>
+  <description><![CDATA[
+<span>62nd Inaugural Lecture Reception</span>
+
+<span><span>admin</span></span>
+
+<span>Sat, 03/15/2025 - 15:49
+</span>
+]]></description>
+  <pubDate>Sat, 15 Mar 2025 14:49:23 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">145 at https://www.lautech.edu.ng</guid>
+    </item>
+<item>
+  <title>2024/2025 NIGERIAN LOAN EDUCATION FUND</title>
+  <link>https://www.lautech.edu.ng/20242025-nigerian-loan-education-fund</link>
+  <description><![CDATA[
+<span>2024/2025 NIGERIAN LOAN EDUCATION FUND</span>
+
+<span><span>admin</span></span>
+
+<span>Mon, 03/10/2025 - 23:09
+</span>
+]]></description>
+  <pubDate>Mon, 10 Mar 2025 22:09:14 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">137 at https://www.lautech.edu.ng</guid>
+    <comments>https://www.lautech.edu.ng/20242025-nigerian-loan-education-fund#comments</comments>
+    </item>
+
+  </channel>
+</rss>
